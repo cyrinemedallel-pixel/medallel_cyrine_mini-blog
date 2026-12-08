@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "titre": "Natural Makeup Look",
+    "image": "images/makeup.jpg",
+    "categorie": "Beauty",
+    "date": "2026-11-02",
+    "contenu": "Découvrez comment réaliser un maquillage naturel et lumineux en quelques minutes.",
+    "contenuComplet": "Étape 1 : Préparez la peau avec une crème hydratante et une base lissante.\n\nÉtape 2 : Appliquez un fond de teint léger avec une éponge humide pour un rendu naturel.\n\nÉtape 3 : Corrigez les petites imperfections avec un correcteur, sans en mettre trop.\n\nÉtape 4 : Ajoutez une touche de blush et d'illuminateur sur les pommettes.\n\nÉtape 5 : Terminez par du mascara et un baume ou rouge à lèvres dans un ton nude."
+  },
+  {
+    "id": 2,
+    "titre": "Skincare Routine",
+    "image": "images/skincare.jpg",
+    "categorie": "Beauty",
+    "date": "2026-11-06",
+    "contenu": "Découvrez les étapes essentielles pour prendre soin de votre peau et adopter une routine quotidienne.",
+    "contenuComplet": "Étape 1 : Nettoyez votre visage matin et soir avec un nettoyant doux.\n\nÉtape 2 : Appliquez un tonique pour rééquilibrer la peau.\n\nÉtape 3 : Utilisez un sérum adapté à vos besoins (hydratation, éclat, anti-imperfections).\n\nÉtape 4 : Hydratez avec une crème adaptée à votre type de peau.\n\nÉtape 5 : Le matin, terminez toujours par une crème solaire SPF 30 ou plus."
+  },
+  {
+    "id": 3,
+    "titre": "Morning Rituals",
+    "image": "images/morning.jpg",
+    "categorie": "Lifestyle",
+    "date": "2026-11-10",
+    "contenu": "Commencez vos journées du bon pied avec des habitudes simples et efficaces.",
+    "contenuComplet": "Étape 1 : Réveillez-vous à heure fixe et buvez un grand verre d'eau.\n\nÉtape 2 : Faites 5 à 10 minutes d'étirements ou de yoga pour réveiller le corps.\n\nÉtape 3 : Prenez un petit-déjeuner équilibré avec des protéines et des fruits.\n\nÉtape 4 : Écrivez vos 3 priorités de la journée.\n\nÉtape 5 : Évitez le téléphone pendant la première demi-heure pour commencer la journée sereinement."
+  },
+  {
+    "id": 4,
+    "titre": "Minimalist Fashion",
+    "image": "images/fashion.jpg",
+    "categorie": "Fashion",
+    "date": "2026-11-14",
+    "contenu": "Moins de pièces, plus de style : adoptez une garde-robe minimaliste et élégante.",
+    "contenuComplet": "Étape 1 : Choisissez une palette de couleurs neutres (noir, blanc, beige, gris).\n\nÉtape 2 : Investissez dans des basiques de qualité : t-shirt blanc, jean droit, blazer.\n\nÉtape 3 : Privilégiez les coupes simples et bien ajustées.\n\nÉtape 4 : Limitez-vous à une ou deux pièces fortes par tenue.\n\nÉtape 5 : Gardez moins de vêtements, mais qui se combinent tous entre eux."
+  },
+  {
+    "id": 5,
+    "titre": "Must-Have Accessories",
+    "image": "images/acc.jpg",
+    "categorie": "Fashion",
+    "date": "2026-11-20",
+    "contenu": "Bijoux, sacs et foulards : les accessoires qui transforment une tenue simple.",
+    "contenuComplet": "Étape 1 : Choisissez un bijou principal et gardez le reste discret.\n\nÉtape 2 : Associez les métaux (or avec or, argent avec argent) pour un rendu harmonieux.\n\nÉtape 3 : Adaptez le sac à l'occasion : un sac structuré pour le travail, un petit sac pour le soir.\n\nÉtape 4 : Utilisez un foulard ou une ceinture pour transformer une tenue simple.\n\nÉtape 5 : Ajoutez une paire de lunettes de soleil pour finir le look."
+  },
+  {
+    "id": 6,
+    "titre": "Living Your Best Life",
+    "image": "images/life.jpg",
+    "categorie": "Lifestyle",
+    "date": "2026-11-25",
+    "contenu": "Vivre pleinement commence par de petits choix quotidiens qui font la différence.",
+    "contenuComplet": "Étape 1 : Définissez ce qui compte vraiment pour vous (santé, famille, passions).\n\nÉtape 2 : Fixez-vous de petits objectifs réalisables chaque semaine.\n\nÉtape 3 : Bougez au moins 30 minutes par jour, même en marchant.\n\nÉtape 4 : Consacrez du temps à une activité qui vous fait plaisir.\n\nÉtape 5 : Notez chaque soir une chose positive de la journée."
+  },
+  {
+    "id": 7,
+    "titre": "A Balanced Lifestyle",
+    "image": "images/lifestyle.jpg",
+    "categorie": "Lifestyle",
+    "date": "2026-12-01",
+    "contenu": "Trouvez l'équilibre entre travail, repos et vie sociale grâce à des habitudes simples.",
+    "contenuComplet": "Étape 1 : Séparez clairement les heures de travail et les heures de repos.\n\nÉtape 2 : Dormez entre 7 et 8 heures par nuit.\n\nÉtape 3 : Planifiez des moments sociaux : un café, un appel, une sortie.\n\nÉtape 4 : Mangez varié et buvez suffisamment d'eau.\n\nÉtape 5 : Faites un bilan le dimanche soir pour préparer la semaine."
+  },
+  {
+    "id": 8,
+    "titre": "The Perfect Daily Routine",
+    "image": "images/routine.jpg",
+    "categorie": "Beauty",
+    "date": "2026-12-04",
+    "contenu": "Une bonne routine n'a pas besoin de dix étapes : l'essentiel est la régularité.",
+    "contenuComplet": "Étape 1 : Matin : nettoyant doux, hydratant et crème solaire.\n\nÉtape 2 : Soir : démaquillage puis nettoyage du visage.\n\nÉtape 3 : Appliquez un sérum ou un soin ciblé deux à trois fois par semaine.\n\nÉtape 4 : Faites un gommage doux une fois par semaine maximum.\n\nÉtape 5 : Soyez régulière : mieux vaut une routine simple appliquée tous les jours que dix produits utilisés rarement."
+  },
+  {
+    "id": 9,
+    "titre": "Self-Care Sunday",
+    "image": "images/selfcare.jpg",
+    "categorie": "Lifestyle",
+    "date": "2026-12-07",
+    "contenu": "Prenez une journée par semaine pour ralentir et recharger vos batteries.",
+    "contenuComplet": "Étape 1 : Éteignez les notifications de votre téléphone pour la journée.\n\nÉtape 2 : Prenez un bain chaud ou une longue douche relaxante.\n\nÉtape 3 : Appliquez un masque pour le visage et un soin pour les cheveux.\n\nÉtape 4 : Lisez un livre, écoutez de la musique ou faites une activité créative.\n\nÉtape 5 : Préparez un repas simple et réconfortant, puis couchez-vous tôt."
+  }
+]
